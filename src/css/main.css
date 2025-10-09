@@ -112,9 +112,6 @@ body {
   margin: 0;
 }
 
-.yotpo-display-l .yotpo-base-layout {
-  width: 100% !important;
-}
 
 #star-rating .yotpo-reviews-star-ratings-widget {
   justify-content: center !important;
