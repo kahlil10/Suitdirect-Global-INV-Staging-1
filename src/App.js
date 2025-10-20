@@ -10,11 +10,11 @@ import UgcGallery from "./components/UgcGallery";
 
 function App() { 
   //Instance ID a
-  let InstanceId_Widget = "612553";  
-  let InstanceId_QA = "626631"; 
-  let InstanceId_SEO = ""; 
-  let InstanceId_Carousel = "620664";
-  let InstanceId_StarRating = "1018974";
+  let InstanceId_Widget = "1231958";  
+  let InstanceId_QA = ""; 
+  let InstanceId_SEO = "1232005"; 
+  let InstanceId_Carousel = "";
+  let InstanceId_StarRating = "1231984";
   let InstanceId_PromotedProd = "";  
   let InstanceId_UgcGallery = ""; 
   let InstanceId_ReviewsTab = "";  
